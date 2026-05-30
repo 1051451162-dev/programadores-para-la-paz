@@ -1,0 +1,6 @@
+¿Qué relación encuentras entre el uso responsable de la información en internet, 
+la participación ciudadana y la organización del trabajo técnico con herramientas como Git? 
+Respueta: La organización técnica (Git) provee la infraestructura para que el uso 
+responsable de la información se materialice en una participación ciudadana 
+efectiva, permitiendo que la sociedad no solo consuma datos, sino que 
+colabore en su creación de forma estructurada, transparente y verificable.
